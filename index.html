@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profil Biodata - Ashvin</title>
+
+  <style>
+    /* ---------- Dasar halaman ---------- */
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #222;
+      background: #fff;
+    }
+
+    section {
+      border-bottom: 2px solid #ccc;   /* garis pemisah antar section */
+      padding: 30px 40px;
+    }
+
+    /* Semua tabel di halaman ini dipakai untuk layout */
+    table {
+      width: 100%;
+      border-collapse: separate;
+      border-spacing: 10px;            /* jarak antar kotak (sel) */
+    }
+
+    /* ---------- Section 1: Menu ---------- */
+    .menu {
+      padding: 10px 40px;
+      border-bottom: 1px solid #ccc;
+    }
+    .menu td {
+      padding: 0;
+    }
+    .brand {
+      font-weight: bold;
+    }
+    .menu-links {
+      text-align: right;
+    }
+    .menu-links a {
+      margin-left: 15px;
+      color: #222;
+      text-decoration: none;
+      font-size: 14px;
+    }
+    .menu-links a:hover {
+      text-decoration: underline;
+    }
+
+    /* ---------- Section 2: Hero (judul kiri, gambar kanan) ---------- */
+    .hero td {
+      width: 50%;
+      vertical-align: top;
+    }
+    .hero h1 {
+      font-size: 24px;
+      margin-top: 0;
+    }
+    .hero p {
+      color: #555;
+    }
+    .btn {
+      display: inline-block;
+      padding: 6px 14px;
+      background: #eee;
+      border: 1px solid #999;
+      color: #222;
+      text-decoration: none;
+      font-size: 13px;
+    }
+
+    /* Kotak abu-abu pengganti gambar */
+    .placeholder {
+      background: #ccc;
+      color: #888;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 32px;
+    }
+    .img-hero {
+      width: 100%;
+      aspect-ratio: 600 / 400;
+    }
+
+    /* ---------- Section 3: About Me (6 box) ---------- */
+    .about {
+      text-align: center;
+    }
+    .about h2,
+    .portfolio h2 {
+      margin-top: 0;
+    }
+    .subtitle {
+      color: #888;
+      font-style: italic;
+      font-size: 14px;
+    }
+    .bio td {
+      width: 33.33%;
+      background: #f2f2f2;
+      border: 1px solid #ddd;
+      padding: 14px;
+      text-align: center;
+    }
+    .bio .label {
+      display: block;
+      font-size: 13px;
+      color: #666;
+    }
+    .bio .value {
+      display: block;
+      font-weight: bold;
+      margin-top: 4px;
+    }
+
+    /* ---------- Section 4: Portofolio ---------- */
+    .portfolio {
+      text-align: center;
+      border-bottom: none;
+    }
+    .project td {
+      width: 33.33%;
+      border: 1px solid #999;
+      padding: 10px;
+      vertical-align: top;
+    }
+    .img-project {
+      width: 100%;
+      aspect-ratio: 350 / 200;
+      font-size: 22px;
+    }
+    .project h3 {
+      font-size: 14px;
+      margin: 10px 0 4px;
+    }
+    .project p {
+      font-size: 13px;
+      margin: 0;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== SECTION 1: MENU ===== -->
+  <header class="menu">
+    <table>
+      <tr>
+        <td class="brand">Brand</td>
+        <td class="menu-links">
+          <a href="#home">Header</a>
+          <a href="#about">Biodata</a>
+          <a href="#portfolio">Portofolio</a>
+        </td>
+      </tr>
+    </table>
+  </header>
+
+  <!-- ===== SECTION 2: JUDUL KIRI + GAMBAR KANAN ===== -->
+  <section id="home" class="hero">
+    <table>
+      <tr>
+        <!-- Kolom kiri: judul -->
+        <td>
+          <h1>Selamat Datang di Website Saya</h1>
+          <p>Ini adalah contoh header dengan dua kolom. Kolom kiri berisi teks seperti ini.</p>
+          <a href="#about" class="btn">Pelajari Lebih Lanjut</a>
+        </td>
+        <!-- Kolom kanan: gambar -->
+        <td>
+          <!-- Ganti div ini dengan foto kamu, contoh:
+               <img src="foto-saya.jpg" alt="Foto Ashvin" width="100%"> -->
+          <div class="placeholder img-hero">600 × 400</div>
+        </td>
+      </tr>
+    </table>
+  </section>
+
+  <!-- ===== SECTION 3: BIODATA (6 BOX) ===== -->
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p class="subtitle">A brief introduction about myself</p>
+
+    <table class="bio">
+      <tr>
+        <td><span class="label">Full Name</span><span class="value">Ashvin</span></td>
+        <td><span class="label">Education</span><span class="value">Isi pendidikan kamu</span></td>
+        <td><span class="label">Pekerjaan</span><span class="value">Performance Marketing Consultant</span></td>
+      </tr>
+      <tr>
+        <td><span class="label">Contact</span><span class="value">email@contoh.com</span></td>
+        <td><span class="label">Hobi</span><span class="value">Isi hobi kamu</span></td>
+        <td><span class="label">Alamat</span><span class="value">Bali, Indonesia</span></td>
+      </tr>
+    </table>
+  </section>
+
+  <!-- ===== SECTION 4: PORTOFOLIO ===== -->
+  <section id="portfolio" class="portfolio">
+    <h2>Portofolio</h2>
+
+    <table class="project">
+      <tr>
+        <td>
+          <div class="placeholder img-project">350 × 200</div>
+          <h3>Proyek 1</h3>
+          <p>Deskripsi proyek 1</p>
+        </td>
+        <td>
+          <div class="placeholder img-project">350 × 200</div>
+          <h3>Proyek 2</h3>
+          <p>Deskripsi proyek 2</p>
+        </td>
+        <td>
+          <div class="placeholder img-project">350 × 200</div>
+          <h3>Proyek 3</h3>
+          <p>Deskripsi proyek 3</p>
+        </td>
+      </tr>
+    </table>
+  </section>
+
+</body>
+</html>
